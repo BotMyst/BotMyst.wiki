@@ -4,7 +4,7 @@ Retrieves information about a specified word from the Oxford dictionary.
 
 Example result:
 
-**WORD**
+**WORD**<br>
 /wəːd/
 
 **Noun**
