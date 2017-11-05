@@ -6,3 +6,4 @@
 ## For developers
 * [Creating commands](https://github.com/LeonLaci/BotMyst/wiki/Creating-commands)
 * [Configuration file](https://github.com/LeonLaci/BotMyst/wiki/BotMyst-Configuration-File)
+* [Disabling commands](https://github.com/LeonLaci/BotMyst/wiki/Disabling-Commands)
